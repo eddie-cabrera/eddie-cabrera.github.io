@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Travels | Eddie Cabrera</title>
+<meta name="description" content="Places I have visited, on a map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="index.html">Eddie Cabrera</a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="homelab.html">Home lab</a><a href="gear.html">Gear</a><a href="travels.html" aria-current="page">Travels</a></nav>
+</header>
+<main>
+<section class="top"><h1>Travels</h1><p>Places I’ve been, from Texas to Japan. Choose a pin to jump to that place.</p><p class="note" id="travel-note">The places are real. Comments and photos are filler for now.</p></section>
+<div class="map" id="map"><div class="views" id="map-views" role="group" aria-label="Zoom the map"></div><svg id="world" viewBox="8 0 346 138" role="group" aria-label="Map of the places I have visited"></svg></div>
+<section class="band"><div class="places" id="places"></div></section>
+</main>
+<footer id="contact">
+  <h2>Get in touch</h2>
+  <div class="big"><a href="mailto:eduardocabrera@outlook.com">eduardocabrera@outlook.com</a><a href="https://www.linkedin.com/in/cabreraeduardo">linkedin.com/in/cabreraeduardo</a><a href="https://github.com/eddie-cabrera">github.com/eddie-cabrera</a></div>
+  <small>Eddie Cabrera</small>
+</footer>
+<script src="data/travels.js"></script>
+<script src="js/map-dots.js"></script>
+<script src="js/map-detail.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

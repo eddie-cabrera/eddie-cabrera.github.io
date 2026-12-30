@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home lab | Eddie Cabrera</title>
+<meta name="description" content="My home lab: a 12U mini rack, a Proxmox server and what I run on it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="index.html">Eddie Cabrera</a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="homelab.html" aria-current="page">Home lab</a><a href="gear.html">Gear</a><a href="travels.html">Travels</a></nav>
+</header>
+<main>
+<section class="top"><h1>Home lab</h1><p>A 12U mini rack in a closet at home, with one small server doing most of the work.</p></section>
+<div class="labmap"><figure class="net" aria-label="Diagram of the home lab: the rack holds the gateway, switch and server, and cables run from the switch to the office and living room">
+  <div class="rack">
+    <h2>The rack</h2>
+    <div class="box"><b>Xfinity gateway</b><span>Router and Wi-Fi access point</span><em class="roam">Wi-Fi roaming with the office</em></div>
+    <i class="cable"></i>
+    <div class="box switch"><b>Ubiquiti switch</b><span>5 ports, 2.5 gigabit</span><div class="ports"><i>Gateway</i><i>Server</i><i>Office</i><i>Shield</i><i class="open">Open</i></div></div>
+    <i class="cable"></i>
+    <div class="box"><b>HP Z2 Mini G5</b><span>Proxmox</span><div class="pair"><div class="in"><b>Pi-hole</b><span>Linux container</span></div><div class="in"><b>Minecraft server</b><span>Docker, in a Linux container</span></div></div></div>
+  </div>
+  <i class="cable phone"></i>
+  <div class="rooms">
+    <div class="room"><h2>Office</h2><div class="box"><b>TP-Link AX3000</b><span>Wi-Fi 6 access point</span><em class="roam">Wi-Fi roaming with the gateway</em></div><i class="cable wifi"></i><div class="box"><b>Two computers</b><span>On Wi-Fi</span></div></div>
+    <div class="room"><h2>Living room</h2><div class="box"><b>NVIDIA Shield TV Pro</b><span>Wired, for streaming</span></div><i class="cable"></i><div class="box"><b>TV</b><span>Shared with a Nintendo Switch OLED</span></div></div>
+  </div>
+</figure><p class="small soft">Solid lines are cables and dotted lines are Wi-Fi.</p></div>
+<section class="band side"><h2>How it works</h2><div class="prose">
+  <p>Internet comes into the rack through an Xfinity gateway, which feeds a 2.5-gigabit switch. From there, cables run to the server, the office and the living room.</p>
+  <p>The server is an HP Z2 Mini G5 running Proxmox. It hosts two Linux containers: one for Pi‑hole, and one that runs a Minecraft server in Docker. Proxmox and Pi‑hole share one SSD, and Minecraft has the other.</p>
+  <p>The home has two Wi‑Fi access points: the gateway itself, and a TP-Link range extender that I wired into the office. I set up roaming between the two, so devices move to whichever signal is stronger.</p>
+</div></section>
+<section class="band" id="lab-grew" hidden><div class="head"><h2>How it grew</h2></div><ol class="steps" id="lab-story"></ol></section>
+<section class="band side"><h2>Hardware</h2><div class="rows" id="lab-hardware"></div></section>
+<section class="band side"><h2>Software</h2><div class="rows" id="lab-software"></div></section>
+<section class="band"><div class="head"><h2>What’s next</h2><p class="soft">It’s a work in progress.</p></div><ol class="steps" id="lab-next"></ol></section>
+</main>
+<footer id="contact">
+  <h2>Get in touch</h2>
+  <div class="big"><a href="mailto:eduardocabrera@outlook.com">eduardocabrera@outlook.com</a><a href="https://www.linkedin.com/in/cabreraeduardo">linkedin.com/in/cabreraeduardo</a><a href="https://github.com/eddie-cabrera">github.com/eddie-cabrera</a></div>
+  <small>Eddie Cabrera</small>
+</footer>
+<script src="data/homelab.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

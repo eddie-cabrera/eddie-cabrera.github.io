@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projects | Eddie Cabrera</title>
+<meta name="description" content="QueueSmart and a Pokémon classification model.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="index.html">Eddie Cabrera</a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="homelab.html">Home lab</a><a href="gear.html">Gear</a><a href="travels.html">Travels</a></nav>
+</header>
+<main>
+<section class="top"><h1>Projects</h1><p>Two software projects from 2026, then the construction projects I worked on before that.</p></section>
+<section class="band proj" id="queuesmart" style="border-top:1px solid var(--line)">
+  <div>
+    <h2>QueueSmart</h2>
+    <p class="soft">Team of four, Summer 2026</p>
+    <p>QueueSmart lets people join a line virtually and see their wait time as it changes. We planned and built it in Agile sprints, with standups and retrospectives.</p>
+    <h3>What it does</h3>
+    <ul>
+      <li>Tracks queues in real time and estimates the wait.</li>
+      <li>Sends notifications inside the app.</li>
+      <li>Gives each role its own level of access.</li>
+      <li>Helps people find the right service with an AI chatbot.</li>
+    </ul>
+    <h3>How we tested it</h3>
+    <p>Unit tests in Jest and Supertest cover authentication, queue management and notifications.</p>
+  </div>
+  <figure class="pic"><div class="stack-d"><div><b>React and Tailwind CSS</b><span>Front end</span></div><i></i><div><b>Node.js and Express</b><span>REST API</span></div><i></i><div class="pair"><div><b>PostgreSQL</b><span>Data</span></div><div><b>Firebase</b><span>Sign-in and roles</span></div></div></div></figure>
+</section>
+<section class="band proj" id="pokemon">
+  <div>
+    <h2>Legendary Pokémon classification</h2>
+    <p class="soft">Team of five, Spring 2026</p>
+    <p>We trained a decision tree in R to predict whether a Pokémon is legendary. It reached 89.67% accuracy on the test set.</p>
+    <h3>What we did</h3>
+    <ul>
+      <li>Split the data into stratified training and test sets.</li>
+      <li>Used cross-validation to prune the tree from 18 nodes to 5, giving up a little accuracy for a model that is easier to explain.</li>
+      <li>Compared the tree with a logistic regression baseline and wrote up the results together.</li>
+    </ul>
+    <h3>Built with</h3>
+    <ul class="tags"><li>R</li><li>RStudio</li><li>Decision trees</li><li>Logistic regression</li></ul>
+  </div>
+  <figure class="pic"><div class="nodes"><div><p><b>18</b>nodes before pruning</p><div><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div><div><p><b>5</b>nodes after pruning</p><div><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></figure>
+</section>
+<section class="band" id="construction">
+  <div class="head"><h2>Construction projects</h2><p class="note small" id="build-note">Sample content while the real list is in progress.</p></div>
+  <div class="builds" id="build-list"></div>
+</section>
+</main>
+<footer id="contact">
+  <h2>Get in touch</h2>
+  <div class="big"><a href="mailto:eduardocabrera@outlook.com">eduardocabrera@outlook.com</a><a href="https://www.linkedin.com/in/cabreraeduardo">linkedin.com/in/cabreraeduardo</a><a href="https://github.com/eddie-cabrera">github.com/eddie-cabrera</a></div>
+  <small>Eddie Cabrera</small>
+</footer>
+<script src="data/construction.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
